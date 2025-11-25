@@ -1,0 +1,74 @@
+Starting training: W=32, A=32
+Traceback (most recent call last):
+  File [35m"<string>"[0m, line [35m1[0m, in [35m<module>[0m
+    from multiprocessing.spawn import spawn_main; [31mspawn_main[0m[1;31m(tracker_fd=17, pipe_handle=31)[0m
+                                                  [31m~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  File [35m"/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/spawn.py"[0m, line [35m122[0m, in [35mspawn_main[0m
+    exitcode = _main(fd, parent_sentinel)
+  File [35m"/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/spawn.py"[0m, line [35m131[0m, in [35m_main[0m
+    [31mprepare[0m[1;31m(preparation_data)[0m
+    [31m~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^^^[0m
+  File [35m"/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/spawn.py"[0m, line [35m246[0m, in [35mprepare[0m
+    [31m_fixup_main_from_path[0m[1;31m(data['init_main_from_path'])[0m
+    [31m~~~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  File [35m"/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/spawn.py"[0m, line [35m297[0m, in [35m_fixup_main_from_path[0m
+    main_content = runpy.run_path(main_path,
+                                  run_name="__mp_main__")
+  File [35m"<frozen runpy>"[0m, line [35m287[0m, in [35mrun_path[0m
+  File [35m"<frozen runpy>"[0m, line [35m98[0m, in [35m_run_module_code[0m
+  File [35m"<frozen runpy>"[0m, line [35m88[0m, in [35m_run_code[0m
+  File [35m"/Users/santhoshtanay/Desktop/momeet/Yet Another New Project/train.py"[0m, line [35m110[0m, in [35m<module>[0m
+    train_acc, train_loss = [31mtrain[0m[1;31m(epoch)[0m
+                            [31m~~~~~[0m[1;31m^^^^^^^[0m
+  File [35m"/Users/santhoshtanay/Desktop/momeet/Yet Another New Project/train.py"[0m, line [35m63[0m, in [35mtrain[0m
+    for batch_idx, (inputs, targets) in [31menumerate[0m[1;31m(trainloader)[0m:
+                                        [31m~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^[0m
+  File [35m"/Users/santhoshtanay/Desktop/momeet/Yet Another New Project/.venv/lib/python3.13/site-packages/torch/utils/data/dataloader.py"[0m, line [35m494[0m, in [35m__iter__[0m
+    return [31mself._get_iterator[0m[1;31m()[0m
+           [31m~~~~~~~~~~~~~~~~~~[0m[1;31m^^[0m
+  File [35m"/Users/santhoshtanay/Desktop/momeet/Yet Another New Project/.venv/lib/python3.13/site-packages/torch/utils/data/dataloader.py"[0m, line [35m427[0m, in [35m_get_iterator[0m
+    return _MultiProcessingDataLoaderIter(self)
+  File [35m"/Users/santhoshtanay/Desktop/momeet/Yet Another New Project/.venv/lib/python3.13/site-packages/torch/utils/data/dataloader.py"[0m, line [35m1170[0m, in [35m__init__[0m
+    [31mw.start[0m[1;31m()[0m
+    [31m~~~~~~~[0m[1;31m^^[0m
+  File [35m"/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/process.py"[0m, line [35m121[0m, in [35mstart[0m
+    self._popen = [31mself._Popen[0m[1;31m(self)[0m
+                  [31m~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+  File [35m"/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/context.py"[0m, line [35m224[0m, in [35m_Popen[0m
+    return [31m_default_context.get_context().Process._Popen[0m[1;31m(process_obj)[0m
+           [31m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^[0m
+  File [35m"/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/context.py"[0m, line [35m289[0m, in [35m_Popen[0m
+    return Popen(process_obj)
+  File [35m"/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/popen_spawn_posix.py"[0m, line [35m32[0m, in [35m__init__[0m
+    [31msuper().__init__[0m[1;31m(process_obj)[0m
+    [31m~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^[0m
+  File [35m"/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/popen_fork.py"[0m, line [35m20[0m, in [35m__init__[0m
+    [31mself._launch[0m[1;31m(process_obj)[0m
+    [31m~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^[0m
+  File [35m"/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/popen_spawn_posix.py"[0m, line [35m42[0m, in [35m_launch[0m
+    prep_data = spawn.get_preparation_data(process_obj._name)
+  File [35m"/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/spawn.py"[0m, line [35m164[0m, in [35mget_preparation_data[0m
+    [31m_check_not_importing_main[0m[1;31m()[0m
+    [31m~~~~~~~~~~~~~~~~~~~~~~~~~[0m[1;31m^^[0m
+  File [35m"/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/spawn.py"[0m, line [35m140[0m, in [35m_check_not_importing_main[0m
+    raise RuntimeError('''
+    ...<16 lines>...
+    ''')
+[1;35mRuntimeError[0m: [35m
+        An attempt has been made to start a new process before the
+        current process has finished its bootstrapping phase.
+
+        This probably means that you are not using fork to start your
+        child processes and you have forgotten to use the proper idiom
+        in the main module:
+
+            if __name__ == '__main__':
+                freeze_support()
+                ...
+
+        The "freeze_support()" line can be omitted if the program
+        is not going to be frozen to produce an executable.
+
+        To fix this issue, refer to the "Safe importing of main module"
+        section in https://docs.python.org/3/library/multiprocessing.html
+        [0m

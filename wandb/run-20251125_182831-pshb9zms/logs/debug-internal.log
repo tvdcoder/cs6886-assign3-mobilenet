@@ -1,0 +1,14 @@
+{"time":"2025-11-25T18:28:32.075436+05:30","level":"INFO","msg":"stream: starting","core version":"0.23.0"}
+{"time":"2025-11-25T18:28:32.852883+05:30","level":"INFO","msg":"stream: created new stream","id":"pshb9zms"}
+{"time":"2025-11-25T18:28:32.852948+05:30","level":"INFO","msg":"handler: started","stream_id":"pshb9zms"}
+{"time":"2025-11-25T18:28:32.853112+05:30","level":"INFO","msg":"stream: started","id":"pshb9zms"}
+{"time":"2025-11-25T18:28:32.853129+05:30","level":"INFO","msg":"writer: started","stream_id":"pshb9zms"}
+{"time":"2025-11-25T18:28:32.853131+05:30","level":"INFO","msg":"sender: started","stream_id":"pshb9zms"}
+{"time":"2025-11-25T18:29:31.356347+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/tanaysunnam2017-qualcomm/cs6886-assign3/pshb9zms/file_stream\": dial tcp 35.186.228.49:443: connect: operation timed out"}
+{"time":"2025-11-25T18:31:31.361031+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/tanaysunnam2017-qualcomm/cs6886-assign3/pshb9zms/file_stream\": dial tcp 35.186.228.49:443: connect: operation timed out"}
+{"time":"2025-11-25T18:41:16.961441+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-11-25T18:41:17.488985+05:30","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2025-11-25T18:41:17.494876+05:30","level":"INFO","msg":"stream: closing","id":"pshb9zms"}
+{"time":"2025-11-25T18:41:17.494935+05:30","level":"INFO","msg":"handler: closed","stream_id":"pshb9zms"}
+{"time":"2025-11-25T18:41:17.495359+05:30","level":"INFO","msg":"sender: closed","stream_id":"pshb9zms"}
+{"time":"2025-11-25T18:41:17.495408+05:30","level":"INFO","msg":"stream: closed","id":"pshb9zms"}

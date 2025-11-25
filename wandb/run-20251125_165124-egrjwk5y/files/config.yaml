@@ -1,0 +1,64 @@
+_wandb:
+    value:
+        cli_version: 0.23.0
+        e:
+            rrbg0coecyl52trziv82h0g5wrmlvjlo:
+                apple:
+                    ecpuCores: 4
+                    gpuCores: 16
+                    memoryGb: 24
+                    name: Apple M4 Pro
+                    pcpuCores: 8
+                    ramTotalBytes: "25769803776"
+                    swapTotalBytes: "3221225472"
+                args:
+                    - --w_bits
+                    - "32"
+                    - --a_bits
+                    - "32"
+                    - --run_name
+                    - baseline_float32
+                codePath: train.py
+                codePathLocal: train.py
+                cpu_count: 12
+                cpu_count_logical: 12
+                disk:
+                    /:
+                        total: "494384795648"
+                        used: "280034578432"
+                email: tanaysunnam2017@gmail.com
+                executable: /Users/santhoshtanay/Desktop/momeet/Yet Another New Project/.venv/bin/python
+                host: MacBook-Pro.local
+                memory:
+                    total: "25769803776"
+                os: macOS-26.0.1-arm64-arm-64bit-Mach-O
+                program: /Users/santhoshtanay/Desktop/momeet/Yet Another New Project/train.py
+                python: CPython 3.13.7
+                root: /Users/santhoshtanay/Desktop/momeet/Yet Another New Project
+                startedAt: "2025-11-25T11:21:24.706891Z"
+                writerId: rrbg0coecyl52trziv82h0g5wrmlvjlo
+        m: []
+        python_version: 3.13.7
+        t:
+            "1":
+                - 1
+                - 41
+            "2":
+                - 1
+                - 41
+            "3":
+                - 2
+                - 13
+                - 16
+            "4": 3.13.7
+            "5": 0.23.0
+            "12": 0.23.0
+            "13": darwin-arm64
+a_bits:
+    value: 32
+epochs:
+    value: 40
+run_name:
+    value: baseline_float32
+w_bits:
+    value: 32

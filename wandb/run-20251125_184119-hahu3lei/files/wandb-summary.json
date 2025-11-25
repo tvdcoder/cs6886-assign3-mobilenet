@@ -1,0 +1,1 @@
+{"_runtime":755,"test_loss":0.6244240587949753,"_wandb":{"runtime":755},"train_acc":79.416,"weight_quant_bits":4,"epoch":14,"activation_quant_bits":6,"train_loss":0.5846002249004286,"_step":14,"test_acc":78.29,"quantized_acc":78.29,"_timestamp":1.7640770362227871e+09}

@@ -1,0 +1,16 @@
+Epoch 1 | Train: 34.81% | Test: 48.23%
+Epoch 2 | Train: 50.36% | Test: 53.85%
+Epoch 3 | Train: 59.34% | Test: 61.30%
+Epoch 4 | Train: 64.43% | Test: 65.68%
+Epoch 5 | Train: 68.20% | Test: 67.16%
+Epoch 6 | Train: 70.92% | Test: 68.89%
+Epoch 7 | Train: 73.32% | Test: 71.04%
+Epoch 8 | Train: 75.23% | Test: 76.22%
+Epoch 9 | Train: 77.22% | Test: 77.19%
+Epoch 10 | Train: 78.76% | Test: 78.57%
+Epoch 11 | Train: 80.35% | Test: 79.17%
+Epoch 12 | Train: 81.27% | Test: 80.47%
+Epoch 13 | Train: 82.43% | Test: 80.77%
+Epoch 14 | Train: 82.94% | Test: 81.19%
+Epoch 15 | Train: 83.13% | Test: 81.39%
+Best Accuracy: 81.39%

@@ -1,0 +1,15 @@
+{"time":"2025-11-25T17:37:36.931301+05:30","level":"INFO","msg":"stream: starting","core version":"0.23.0"}
+{"time":"2025-11-25T17:37:37.466903+05:30","level":"INFO","msg":"stream: created new stream","id":"6es32fbn"}
+{"time":"2025-11-25T17:37:37.466981+05:30","level":"INFO","msg":"handler: started","stream_id":"6es32fbn"}
+{"time":"2025-11-25T17:37:37.467113+05:30","level":"INFO","msg":"stream: started","id":"6es32fbn"}
+{"time":"2025-11-25T17:37:37.467187+05:30","level":"INFO","msg":"sender: started","stream_id":"6es32fbn"}
+{"time":"2025-11-25T17:37:37.467189+05:30","level":"INFO","msg":"writer: started","stream_id":"6es32fbn"}
+{"time":"2025-11-25T17:38:42.509851+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/tanaysunnam2017-qualcomm/cs6886-assign3/6es32fbn/file_stream\": dial tcp 35.186.228.49:443: connect: operation timed out"}
+{"time":"2025-11-25T17:39:42.509306+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/tanaysunnam2017-qualcomm/cs6886-assign3/6es32fbn/file_stream\": dial tcp 35.186.228.49:443: connect: operation timed out"}
+{"time":"2025-11-25T17:40:03.378236+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/tanaysunnam2017-qualcomm/cs6886-assign3/6es32fbn/file_stream\": dial tcp 35.186.228.49:443: connect: operation timed out"}
+{"time":"2025-11-25T17:50:17.427189+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-11-25T17:50:17.896062+05:30","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2025-11-25T17:50:17.903435+05:30","level":"INFO","msg":"stream: closing","id":"6es32fbn"}
+{"time":"2025-11-25T17:50:17.903478+05:30","level":"INFO","msg":"handler: closed","stream_id":"6es32fbn"}
+{"time":"2025-11-25T17:50:17.903705+05:30","level":"INFO","msg":"sender: closed","stream_id":"6es32fbn"}
+{"time":"2025-11-25T17:50:17.903734+05:30","level":"INFO","msg":"stream: closed","id":"6es32fbn"}

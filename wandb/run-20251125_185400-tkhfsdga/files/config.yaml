@@ -1,0 +1,66 @@
+_wandb:
+    value:
+        cli_version: 0.23.0
+        e:
+            2buc8zstj0a31e59ptgcv0dz1smb9cmx:
+                apple:
+                    ecpuCores: 4
+                    gpuCores: 16
+                    memoryGb: 24
+                    name: Apple M4 Pro
+                    pcpuCores: 8
+                    ramTotalBytes: "25769803776"
+                    swapTotalBytes: "3221225472"
+                args:
+                    - --w_bits
+                    - "4"
+                    - --a_bits
+                    - "4"
+                    - --epochs
+                    - "15"
+                    - --run_name
+                    - w4_a4
+                codePath: train.py
+                codePathLocal: train.py
+                cpu_count: 12
+                cpu_count_logical: 12
+                disk:
+                    /:
+                        total: "494384795648"
+                        used: "280510382080"
+                email: tanaysunnam2017@gmail.com
+                executable: /Users/santhoshtanay/Desktop/momeet/Yet Another New Project/.venv/bin/python
+                host: MacBook-Pro.local
+                memory:
+                    total: "25769803776"
+                os: macOS-26.0.1-arm64-arm-64bit-Mach-O
+                program: /Users/santhoshtanay/Desktop/momeet/Yet Another New Project/train.py
+                python: CPython 3.13.7
+                root: /Users/santhoshtanay/Desktop/momeet/Yet Another New Project
+                startedAt: "2025-11-25T13:24:00.519490Z"
+                writerId: 2buc8zstj0a31e59ptgcv0dz1smb9cmx
+        m: []
+        python_version: 3.13.7
+        t:
+            "1":
+                - 1
+                - 41
+            "2":
+                - 1
+                - 41
+            "3":
+                - 2
+                - 13
+                - 16
+            "4": 3.13.7
+            "5": 0.23.0
+            "12": 0.23.0
+            "13": darwin-arm64
+a_bits:
+    value: 4
+epochs:
+    value: 15
+run_name:
+    value: w4_a4
+w_bits:
+    value: 4

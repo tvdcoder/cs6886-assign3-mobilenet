@@ -1,0 +1,66 @@
+_wandb:
+    value:
+        cli_version: 0.23.0
+        e:
+            66gmpnhqzh4x26o01a00149o9i6odvkk:
+                apple:
+                    ecpuCores: 4
+                    gpuCores: 16
+                    memoryGb: 24
+                    name: Apple M4 Pro
+                    pcpuCores: 8
+                    ramTotalBytes: "25769803776"
+                    swapTotalBytes: "3221225472"
+                args:
+                    - --w_bits
+                    - "8"
+                    - --a_bits
+                    - "8"
+                    - --epochs
+                    - "15"
+                    - --run_name
+                    - w8_a8
+                codePath: train.py
+                codePathLocal: train.py
+                cpu_count: 12
+                cpu_count_logical: 12
+                disk:
+                    /:
+                        total: "494384795648"
+                        used: "280089980928"
+                email: tanaysunnam2017@gmail.com
+                executable: /Users/santhoshtanay/Desktop/momeet/Yet Another New Project/.venv/bin/python
+                host: MacBook-Pro.local
+                memory:
+                    total: "25769803776"
+                os: macOS-26.0.1-arm64-arm-64bit-Mach-O
+                program: /Users/santhoshtanay/Desktop/momeet/Yet Another New Project/train.py
+                python: CPython 3.13.7
+                root: /Users/santhoshtanay/Desktop/momeet/Yet Another New Project
+                startedAt: "2025-11-25T12:07:36.651197Z"
+                writerId: 66gmpnhqzh4x26o01a00149o9i6odvkk
+        m: []
+        python_version: 3.13.7
+        t:
+            "1":
+                - 1
+                - 41
+            "2":
+                - 1
+                - 41
+            "3":
+                - 2
+                - 13
+                - 16
+            "4": 3.13.7
+            "5": 0.23.0
+            "12": 0.23.0
+            "13": darwin-arm64
+a_bits:
+    value: 8
+epochs:
+    value: 15
+run_name:
+    value: w8_a8
+w_bits:
+    value: 8
