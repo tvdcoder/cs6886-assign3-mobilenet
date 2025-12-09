@@ -1,5 +1,9 @@
 # MobileNet-v2 Quantization on CIFAR-10
 
+![Python](https://img.shields.io/badge/python-3.8+-blue.svg)
+![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-ee4c2c.svg)
+![WandB](https://img.shields.io/badge/Weights_&_Biases-FFBE00?logo=weightsandbiases&logoColor=black)
+
 This repository implements a custom "Fake Quantization" engine for MobileNet-v2 from scratch, without using PyTorch's quantization API or external compression libraries.
 
 ## 📂 Project Structure
@@ -15,10 +19,9 @@ This repository implements a custom "Fake Quantization" engine for MobileNet-v2 
 * Torchvision
 * WandB (Weights & Biases)
 
-Install dependencies:
-
+**Install dependencies:**
+```bash
 pip install torch torchvision wandb
-
 🚀 Usage
 1. Train Baseline (FP32)
 
@@ -47,11 +50,11 @@ Bash
 python calc_size.py
 📊 Results
 Configuration	Accuracy	Model Size (MB)	Compression Ratio
-FP32 (Baseline)	87.09%	10.48 MB	1.00x
-W4-A8 (Best)	80.25%	1.61 MB	6.50x
-W4-A4 (Aggressive)	69.38%	1.35 MB	7.75x
+FP32 (Baseline)	90.82%	10.48 MB	1.00x
+W4-A8 (Best)	88.77%	1.61 MB	6.50x
+W4-A4 (Aggressive)	71.56%	1.35 MB	7.75x
 📝 Design Notes
-Quantization Scheme: Symmetric Linear Quantization (STE).
+Quantization Scheme: Symmetric Linear Quantization (Straight-Through Estimator).
 
 Metadata Overhead: We account for 1 Float32 scale factor per quantized layer.
 

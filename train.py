@@ -14,8 +14,9 @@ def main():
     parser = argparse.ArgumentParser(description='MobileNet Quantization')
     parser.add_argument('--w_bits', type=int, default=32, help='Weight quantization bits')
     parser.add_argument('--a_bits', type=int, default=32, help='Activation quantization bits')
-    parser.add_argument('--epochs', type=int, default=40, help='Number of epochs') 
+    parser.add_argument('--epochs', type=int, default=150, help='Number of epochs') 
     parser.add_argument('--run_name', type=str, default=None, help='WandB run name')
+    parser.add_argument('--lr', type=float, default=0.1, help='Initial learning rate')
     args = parser.parse_args()
 
     # --- M4 PRO DEVICE SETUP ---
@@ -27,6 +28,8 @@ def main():
     wandb.init(project="cs6886-assign3", name=run_name, config=args)
 
     # --- DATA PREP ---
+    # We add Cutout-style augmentation logic or just stronger standard augs if needed
+    # But standard RandomCrop + Flip is usually enough for 92% with enough epochs
     transform_train = transforms.Compose([
         transforms.RandomCrop(32, padding=4),
         transforms.RandomHorizontalFlip(),
@@ -39,25 +42,25 @@ def main():
         transforms.Normalize((0.4914, 0.4822, 0.4465), (0.2023, 0.1994, 0.2010)),
     ])
 
-    # Note: num_workers > 0 requires the if __name__ == '__main__' block on macOS
-    trainset = torchvision.datasets.CIFAR10(root='./data', train=True, download=True, transform=transform_train)
-    trainloader = torch.utils.data.DataLoader(trainset, batch_size=128, shuffle=True, num_workers=2)
+    if __name__ == '__main__':
+        trainset = torchvision.datasets.CIFAR10(root='./data', train=True, download=True, transform=transform_train)
+        trainloader = torch.utils.data.DataLoader(trainset, batch_size=128, shuffle=True, num_workers=2)
 
-    testset = torchvision.datasets.CIFAR10(root='./data', train=False, download=True, transform=transform_test)
-    testloader = torch.utils.data.DataLoader(testset, batch_size=100, shuffle=False, num_workers=2)
+        testset = torchvision.datasets.CIFAR10(root='./data', train=False, download=True, transform=transform_test)
+        testloader = torch.utils.data.DataLoader(testset, batch_size=100, shuffle=False, num_workers=2)
 
     # --- MODEL & OPTIMIZER ---
     net = get_mobilenet_cifar(w_bits=args.w_bits, a_bits=args.a_bits)
     net = net.to(device)
 
     criterion = nn.CrossEntropyLoss()
-    optimizer = optim.SGD(net.parameters(), lr=0.05, momentum=0.9, weight_decay=4e-5)
+    # OPTIMIZATION: Increased LR to 0.1 and Weight Decay to 5e-4 for better generalization
+    optimizer = optim.SGD(net.parameters(), lr=args.lr, momentum=0.9, weight_decay=5e-4)
     scheduler = torch.optim.lr_scheduler.CosineAnnealingLR(optimizer, T_max=args.epochs)
 
     # --- TRAINING LOOP ---
     best_acc = 0
 
-    # We define the inner loops here to capture local variables easily
     for epoch in range(args.epochs):
         net.train()
         train_loss = 0
@@ -117,11 +120,10 @@ def main():
             "quantized_acc": test_acc 
         })
         
-        print(f"Epoch {epoch+1} | Train: {train_acc:.2f}% | Test: {test_acc:.2f}%")
+        print(f"Epoch {epoch+1}/{args.epochs} | Train: {train_acc:.2f}% | Test: {test_acc:.2f}%")
 
     print(f"Best Accuracy: {best_acc}%")
     wandb.finish()
 
 if __name__ == '__main__':
-    # This block prevents the multiprocessing error on macOS
     main()
